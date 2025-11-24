@@ -1,0 +1,22 @@
+
+#include <stdio.h>
+
+int main() {
+    int code;
+    int secret = 428619;
+
+    printf("Enter secret code: ");
+    scanf("%d", &code);
+
+    if (code < 0) {
+        printf("Invalid input! \n");
+    }
+    else if (code == secret) {
+        printf("Door opened successfully!\n");
+    }
+    else {
+        printf("Wrong code! Door cannot be opened.\n");
+    }
+
+    return 0;
+}
